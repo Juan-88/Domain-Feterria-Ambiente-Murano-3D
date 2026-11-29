@@ -1,0 +1,23 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+*.log
+.env
+target/
+node_modules/
+dist/
+scripts/evidencia/
+
+# Database backups (scripts/respaldo.sh)
+respaldos/
+# Local AI runtime state
+.atl/
+
+# Local design tooling
+.taste-skill/
+frontend/design-reference/
